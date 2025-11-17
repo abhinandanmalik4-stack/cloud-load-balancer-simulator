@@ -54,7 +54,5 @@ Perfect for cloud computing students, beginners, and developers learning about *
 - **ttk ProgressBars**
 - **simpledialog & messagebox** for input dialogs
 
----
 
-## 📂 Project Structure
 
